@@ -3,9 +3,9 @@ import {
   Group, IcosahedronGeometry, InstancedMesh, Mesh, MeshStandardMaterial, Object3D, Scene,
   CanvasTexture, RepeatWrapping, Shape, ShapeGeometry, SRGBColorSpace, TextureLoader, Vector2, Vector3,
 } from 'three'
-import vegetation from '../data/vegetation.json'
-import { land, trafficRoutes, waterfrontWalk } from '../scene/sandboxSite'
-import { walkGround } from '../scene/sandboxWalk'
+import vegetation from '../../data/vegetation.json'
+import { land, trafficRoutes, waterfrontWalk } from '../../scene/sandboxSite'
+import { walkGround } from '../../scene/sandboxWalk'
 
 const roadNorth = new Vector3(0, 0, 1)
 const greeneryColor = 'rgb(' + vegetation.foliageColor.join(',') + ')'

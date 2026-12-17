@@ -3,15 +3,15 @@ import {
   MeshStandardMaterial, Scene, Texture, TextureLoader, WebGLRenderer,
 } from 'three'
 import type { SandboxWeather } from '../rendering/environment'
-import type { DirectRenderer } from '../rendering/renderers'
-import { atmosphere } from './atmosphere'
-import { createFilm } from './film'
+import type { DirectRenderer } from '../rendering/DirectRenderer'
+import { atmosphere } from './effects/atmosphere'
+import { createFilm } from './effects/film'
 import { Surfaces, type District, type Point } from './geometry'
-import { foliage, groundPlane, grove, promenade } from './landscape'
+import { foliage, groundPlane, grove, promenade } from './scenery/landscape'
 import { asphalt, canal, createUniforms, facade, surface } from './materials'
-import { createTraffic } from './traffic'
-import { streetLights } from './streetLights'
-import { createReflection } from './reflection'
+import { createTraffic } from './scenery/traffic'
+import { streetLights } from './scenery/streetLights'
+import { createReflection } from './effects/reflection'
 
 function architecture(buildings: District['buildings'], material: MeshStandardMaterial) {
   const blocks = new Surfaces()

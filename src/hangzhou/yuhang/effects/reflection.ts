@@ -1,6 +1,6 @@
 import { HalfFloatType, Matrix4, PerspectiveCamera, Vector3, WebGLRenderTarget,
   type Group, type Scene, type WebGLRenderer } from 'three'
-import type { CityUniforms } from './materials'
+import type { CityUniforms } from '../materials'
 
 // Share one mirrored view across the garden pools. Only above-ground geometry is visible to it.
 export function createReflection(renderer: WebGLRenderer, scene: Scene, uniforms: CityUniforms) {

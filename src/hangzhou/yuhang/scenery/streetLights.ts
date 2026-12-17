@@ -2,9 +2,9 @@ import {
   AdditiveBlending, BoxGeometry, BufferGeometry, Float32BufferAttribute, Group,
   InstancedMesh, MeshStandardMaterial, Object3D, Points, ShaderMaterial, Vector3,
 } from 'three'
-import type { Street } from './geometry'
+import type { Street } from '../geometry'
 import { promenade } from './landscape'
-import type { CityUniforms } from './materials'
+import type { CityUniforms } from '../materials'
 
 // Match the 32 m spacing of the warm pools in the road material.
 export function streetLights(streets: Street[], uniforms: CityUniforms) {

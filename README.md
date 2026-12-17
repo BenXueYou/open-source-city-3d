@@ -22,8 +22,11 @@ pnpm dev
 
 ## 目录
 
-- `src/main.ts`：挂载杭州沙盘页面并绑定页面事件。
-- `src/hangzhou`：杭州沙盘模块。`components` 存放控制面板，`scene` 存放机位与漫游，`rendering` 存放渲染与环境效果，`yuhang` 存放海创园专用场景。
+从 `src/main.ts` 的页面事件进入 `src/hangzhou/createScene.ts`，查看场景加载、相机控制和资源释放。默认的钱江新城使用 `rendering/engines/hybrid.ts`，带 `?district=yuhang` 时按需加载 `yuhang/scene.ts`。
+
+- `src/hangzhou/components` 存放控制面板，`scene` 存放站点配置、机位和漫游控制。
+- `src/hangzhou/rendering` 中的 `DirectRenderer.ts` 定义渲染接口。`engines` 存放 Three.js、Cesium 和混合渲染实现，`map` 负责坐标转换和底图显隐，`effects` 负责灯光、水流和场景装饰。
+- `src/hangzhou/yuhang` 存放海创园场景、几何和材质。`scenery` 负责景观、车流和路灯，`effects` 负责大气、反射、后期处理和自适应分辨率。
 - `src/hangzhou/api` 存放模型资源地址和底图适配，`data` 存放模块直接导入的模型覆盖范围和植被数据。
 - `public`：解压后的运行资源目录。
 - `tools/hangzhou`：杭州沙盘模型及数据准备工具。

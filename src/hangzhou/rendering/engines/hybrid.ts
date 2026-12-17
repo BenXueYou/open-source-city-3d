@@ -1,5 +1,7 @@
-import { createCesium, createThree, type DirectRenderer } from './renderers'
-import { mapOpacity } from './mapVisibility'
+import { createThree } from './threeRenderer'
+import { createCesium } from './cesiumRenderer'
+import { type DirectRenderer } from '../DirectRenderer'
+import { mapOpacity } from '../map/mapVisibility'
 
 // 两层使用同一局部相机。底层仅绘制影像，上层仅绘制模型。
 export function createHybrid(host: HTMLElement, signal: AbortSignal, sandbox = false): DirectRenderer {

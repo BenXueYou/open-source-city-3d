@@ -2,8 +2,8 @@ import {
   HalfFloatType, LinearMipmapLinearFilter, Mesh, OrthographicCamera, PlaneGeometry,
   Matrix4, Scene, ShaderMaterial, Vector3, WebGLRenderTarget, type PerspectiveCamera, type WebGLRenderer,
 } from 'three'
-import { weatherFunctions } from '../rendering/environment'
-import type { CityUniforms } from './materials'
+import { weatherFunctions } from '../../rendering/environment'
+import type { CityUniforms } from '../materials'
 import { createAdaptiveResolution } from './adaptiveResolution'
 
 // A single HDR target supplies the full-resolution image and the wider glow samples.

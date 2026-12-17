@@ -2,8 +2,8 @@ import {
   BackSide, Color, DirectionalLight, Fog, HemisphereLight, Mesh, ShaderMaterial, SphereGeometry,
   type PerspectiveCamera, type Scene, type WebGLRenderer,
 } from 'three'
-import { resolveEnvironment, weatherFunctions, type SandboxWeather } from '../rendering/environment'
-import type { CityUniforms } from './materials'
+import { resolveEnvironment, weatherFunctions, type SandboxWeather } from '../../rendering/environment'
+import type { CityUniforms } from '../materials'
 
 const skyFragment = /* glsl */ `
   varying vec3 ray;

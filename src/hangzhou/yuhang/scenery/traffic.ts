@@ -1,7 +1,7 @@
 import { Mesh, ShaderMaterial } from 'three'
-import type { SandboxWeather } from '../rendering/environment'
-import { Surfaces, type Street } from './geometry'
-import { declarations, type CityUniforms } from './materials'
+import type { SandboxWeather } from '../../rendering/environment'
+import { Surfaces, type Street } from '../geometry'
+import { declarations, type CityUniforms } from '../materials'
 
 // Two directional carriageways. The simulated queue extends back from the intersection at peak times.
 export function createTraffic(streets: Street[], uniforms: CityUniforms) {
