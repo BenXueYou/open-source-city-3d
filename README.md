@@ -1,0 +1,34 @@
+# Hangzhou City 3D
+
+杭州城市三维沙盘示例，包含钱江新城滨江沙盘与余杭海创园沙盘。项目使用 TypeScript、Three.js、Cesium 和 Vite，演示分块模型加载、混合渲染、昼夜环境、图层控制、预设机位、车流和第一人称漫游。
+
+## 快速开始
+
+需要 Node.js 20 或更高版本。先准备与项目版本匹配的资源包，并将其中的 `public/` 目录解压到项目根目录。
+
+```bash
+pnpm install --frozen-lockfile
+pnpm check:assets
+pnpm dev
+```
+
+浏览器打开 Vite 输出的地址。生产构建使用 `pnpm build`，本地预览使用 `pnpm preview`。
+
+## 资源
+
+运行资源与源码分开发布，资源包应包含 `public/hangzhou-optimized`、`public/hangzhou-sandbox` 和 `public/water`。`pnpm check:assets` 会检查清单、首批模型、纹理和所有清单中的分块文件。
+
+首个本地资源包名为 `hangzhou-city-3d-assets-v1.0.0.zip`，约 398 MiB（解压后约 487 MiB）。SHA-256：`b2fd411eb32ddf627ce3a29fa55504ce6fde62690c23ceb8c84a65fb1ff15b99`。解压 ZIP 中的 `public/` 目录到项目根目录。该大型文件由本地整理流程生成，未纳入 Git。
+
+## 目录
+
+- `src/city-compare/hangzhou`：两个杭州沙盘的场景、环境、交互和控制面板。
+- `src/city-compare/rendering`：Cesium、Three.js 及混合渲染适配。
+- `public`：解压后的运行资源目录。
+- `tools/city-compare`：模型准备和导出工具。
+
+页面支持 `?scene=hangzhou&mode=sandbox` 进入钱江新城，追加 `&district=yuhang` 进入余杭海创园。地图影像是可选的在线服务，未配置密钥时仍可使用本地场景。
+
+## 许可
+
+源码采用 MIT License。第三方库、在线地图服务以及模型和纹理资源遵循各自的许可与使用条款，详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
