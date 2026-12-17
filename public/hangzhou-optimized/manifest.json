@@ -1,0 +1,779 @@
+{
+  "layers": [
+    {
+      "key": "buildings",
+      "chunks": [
+        {
+          "file": "buildings-0.glb",
+          "sourceTriangles": 150568,
+          "triangles": 150106,
+          "primitives": 13,
+          "bytes": 4487284
+        },
+        {
+          "file": "buildings-1.glb",
+          "sourceTriangles": 150169,
+          "triangles": 142924,
+          "primitives": 6,
+          "bytes": 2996384
+        },
+        {
+          "file": "buildings-2.glb",
+          "sourceTriangles": 150436,
+          "triangles": 143954,
+          "primitives": 2,
+          "bytes": 1519368
+        },
+        {
+          "file": "buildings-3.glb",
+          "sourceTriangles": 150143,
+          "triangles": 143537,
+          "primitives": 8,
+          "bytes": 2816560
+        },
+        {
+          "file": "buildings-4.glb",
+          "sourceTriangles": 150491,
+          "triangles": 147236,
+          "primitives": 15,
+          "bytes": 3937632
+        },
+        {
+          "file": "buildings-5.glb",
+          "sourceTriangles": 150060,
+          "triangles": 148028,
+          "primitives": 25,
+          "bytes": 4172284
+        },
+        {
+          "file": "buildings-6.glb",
+          "sourceTriangles": 150005,
+          "triangles": 149583,
+          "primitives": 59,
+          "bytes": 4580352
+        },
+        {
+          "file": "buildings-7.glb",
+          "sourceTriangles": 150770,
+          "triangles": 150522,
+          "primitives": 65,
+          "bytes": 4554480
+        },
+        {
+          "file": "buildings-8.glb",
+          "sourceTriangles": 150392,
+          "triangles": 150095,
+          "primitives": 2,
+          "bytes": 4599372
+        },
+        {
+          "file": "buildings-9.glb",
+          "sourceTriangles": 150380,
+          "triangles": 149755,
+          "primitives": 3,
+          "bytes": 4626660
+        },
+        {
+          "file": "buildings-10.glb",
+          "sourceTriangles": 150064,
+          "triangles": 149865,
+          "primitives": 3,
+          "bytes": 4642868
+        },
+        {
+          "file": "buildings-11.glb",
+          "sourceTriangles": 150314,
+          "triangles": 150225,
+          "primitives": 2,
+          "bytes": 4659280
+        },
+        {
+          "file": "buildings-12.glb",
+          "sourceTriangles": 152856,
+          "triangles": 152430,
+          "primitives": 4,
+          "bytes": 4551424
+        },
+        {
+          "file": "buildings-13.glb",
+          "sourceTriangles": 150520,
+          "triangles": 148826,
+          "primitives": 2,
+          "bytes": 3704216
+        },
+        {
+          "file": "buildings-14.glb",
+          "sourceTriangles": 150024,
+          "triangles": 147957,
+          "primitives": 3,
+          "bytes": 3655176
+        },
+        {
+          "file": "buildings-15.glb",
+          "sourceTriangles": 150007,
+          "triangles": 146496,
+          "primitives": 2,
+          "bytes": 3473236
+        },
+        {
+          "file": "buildings-16.glb",
+          "sourceTriangles": 151861,
+          "triangles": 148483,
+          "primitives": 3,
+          "bytes": 2807484
+        },
+        {
+          "file": "buildings-17.glb",
+          "sourceTriangles": 150067,
+          "triangles": 147899,
+          "primitives": 1,
+          "bytes": 1856096
+        },
+        {
+          "file": "buildings-18.glb",
+          "sourceTriangles": 150293,
+          "triangles": 143950,
+          "primitives": 1,
+          "bytes": 1588916
+        },
+        {
+          "file": "buildings-19.glb",
+          "sourceTriangles": 150157,
+          "triangles": 147908,
+          "primitives": 1,
+          "bytes": 1835732
+        },
+        {
+          "file": "buildings-20.glb",
+          "sourceTriangles": 150216,
+          "triangles": 149283,
+          "primitives": 1,
+          "bytes": 1925260
+        },
+        {
+          "file": "buildings-21.glb",
+          "sourceTriangles": 150151,
+          "triangles": 149600,
+          "primitives": 5,
+          "bytes": 4202092
+        },
+        {
+          "file": "buildings-22.glb",
+          "sourceTriangles": 151732,
+          "triangles": 151568,
+          "primitives": 9,
+          "bytes": 4714304
+        },
+        {
+          "file": "buildings-23.glb",
+          "sourceTriangles": 151134,
+          "triangles": 150624,
+          "primitives": 6,
+          "bytes": 4647816
+        },
+        {
+          "file": "buildings-24.glb",
+          "sourceTriangles": 150524,
+          "triangles": 150424,
+          "primitives": 3,
+          "bytes": 4686772
+        },
+        {
+          "file": "buildings-25.glb",
+          "sourceTriangles": 150006,
+          "triangles": 149678,
+          "primitives": 4,
+          "bytes": 4653168
+        },
+        {
+          "file": "buildings-26.glb",
+          "sourceTriangles": 150000,
+          "triangles": 149838,
+          "primitives": 12,
+          "bytes": 4712908
+        },
+        {
+          "file": "buildings-27.glb",
+          "sourceTriangles": 150280,
+          "triangles": 150183,
+          "primitives": 5,
+          "bytes": 4670836
+        },
+        {
+          "file": "buildings-28.glb",
+          "sourceTriangles": 150119,
+          "triangles": 148485,
+          "primitives": 10,
+          "bytes": 4352812
+        },
+        {
+          "file": "buildings-29.glb",
+          "sourceTriangles": 151423,
+          "triangles": 150132,
+          "primitives": 3,
+          "bytes": 3904852
+        },
+        {
+          "file": "buildings-30.glb",
+          "sourceTriangles": 150422,
+          "triangles": 150399,
+          "primitives": 3,
+          "bytes": 4379720
+        },
+        {
+          "file": "buildings-31.glb",
+          "sourceTriangles": 150204,
+          "triangles": 150187,
+          "primitives": 2,
+          "bytes": 4366680
+        },
+        {
+          "file": "buildings-32.glb",
+          "sourceTriangles": 150318,
+          "triangles": 149966,
+          "primitives": 51,
+          "bytes": 4448384
+        },
+        {
+          "file": "buildings-33.glb",
+          "sourceTriangles": 150021,
+          "triangles": 142411,
+          "primitives": 34,
+          "bytes": 2643152
+        },
+        {
+          "file": "buildings-34.glb",
+          "sourceTriangles": 150068,
+          "triangles": 148161,
+          "primitives": 96,
+          "bytes": 4284800
+        },
+        {
+          "file": "buildings-35.glb",
+          "sourceTriangles": 150643,
+          "triangles": 145770,
+          "primitives": 52,
+          "bytes": 3870984
+        },
+        {
+          "file": "buildings-36.glb",
+          "sourceTriangles": 150036,
+          "triangles": 138650,
+          "primitives": 3,
+          "bytes": 1475008
+        },
+        {
+          "file": "buildings-37.glb",
+          "sourceTriangles": 150121,
+          "triangles": 146305,
+          "primitives": 23,
+          "bytes": 3297160
+        },
+        {
+          "file": "buildings-38.glb",
+          "sourceTriangles": 150061,
+          "triangles": 145508,
+          "primitives": 25,
+          "bytes": 3725436
+        },
+        {
+          "file": "buildings-39.glb",
+          "sourceTriangles": 150020,
+          "triangles": 149100,
+          "primitives": 43,
+          "bytes": 4499812
+        },
+        {
+          "file": "buildings-40.glb",
+          "sourceTriangles": 150056,
+          "triangles": 149194,
+          "primitives": 99,
+          "bytes": 4357028
+        },
+        {
+          "file": "buildings-41.glb",
+          "sourceTriangles": 173612,
+          "triangles": 172241,
+          "primitives": 69,
+          "bytes": 3787760
+        },
+        {
+          "file": "buildings-42.glb",
+          "sourceTriangles": 153465,
+          "triangles": 151702,
+          "primitives": 5,
+          "bytes": 2925792
+        },
+        {
+          "file": "buildings-43.glb",
+          "sourceTriangles": 156119,
+          "triangles": 156052,
+          "primitives": 4,
+          "bytes": 3047480
+        },
+        {
+          "file": "buildings-44.glb",
+          "sourceTriangles": 181439,
+          "triangles": 178221,
+          "primitives": 5,
+          "bytes": 3391692
+        },
+        {
+          "file": "buildings-45.glb",
+          "sourceTriangles": 159704,
+          "triangles": 159704,
+          "primitives": 1,
+          "bytes": 3132320
+        },
+        {
+          "file": "buildings-46.glb",
+          "sourceTriangles": 155802,
+          "triangles": 149858,
+          "primitives": 12,
+          "bytes": 3045540
+        },
+        {
+          "file": "buildings-47.glb",
+          "sourceTriangles": 155368,
+          "triangles": 150741,
+          "primitives": 14,
+          "bytes": 3433384
+        },
+        {
+          "file": "buildings-48.glb",
+          "sourceTriangles": 147909,
+          "triangles": 141581,
+          "primitives": 21,
+          "bytes": 2940324
+        }
+      ]
+    },
+    {
+      "key": "roads",
+      "chunks": [
+        {
+          "file": "roads-0.glb",
+          "sourceTriangles": 200000,
+          "triangles": 181438,
+          "primitives": 1,
+          "bytes": 4941636
+        },
+        {
+          "file": "roads-1.glb",
+          "sourceTriangles": 200000,
+          "triangles": 173873,
+          "primitives": 1,
+          "bytes": 5023436
+        },
+        {
+          "file": "roads-2.glb",
+          "sourceTriangles": 200000,
+          "triangles": 184750,
+          "primitives": 1,
+          "bytes": 5516976
+        },
+        {
+          "file": "roads-3.glb",
+          "sourceTriangles": 200000,
+          "triangles": 183429,
+          "primitives": 1,
+          "bytes": 4894952
+        },
+        {
+          "file": "roads-4.glb",
+          "sourceTriangles": 200000,
+          "triangles": 180372,
+          "primitives": 1,
+          "bytes": 5197400
+        },
+        {
+          "file": "roads-5.glb",
+          "sourceTriangles": 200000,
+          "triangles": 184380,
+          "primitives": 1,
+          "bytes": 5176828
+        },
+        {
+          "file": "roads-6.glb",
+          "sourceTriangles": 200000,
+          "triangles": 178871,
+          "primitives": 1,
+          "bytes": 5054156
+        },
+        {
+          "file": "roads-7.glb",
+          "sourceTriangles": 200000,
+          "triangles": 179497,
+          "primitives": 1,
+          "bytes": 5274340
+        },
+        {
+          "file": "roads-8.glb",
+          "sourceTriangles": 200000,
+          "triangles": 167022,
+          "primitives": 1,
+          "bytes": 5126892
+        },
+        {
+          "file": "roads-9.glb",
+          "sourceTriangles": 200000,
+          "triangles": 186549,
+          "primitives": 1,
+          "bytes": 5211572
+        },
+        {
+          "file": "roads-10.glb",
+          "sourceTriangles": 200000,
+          "triangles": 184626,
+          "primitives": 1,
+          "bytes": 4994016
+        },
+        {
+          "file": "roads-11.glb",
+          "sourceTriangles": 200000,
+          "triangles": 184682,
+          "primitives": 1,
+          "bytes": 4622724
+        },
+        {
+          "file": "roads-12.glb",
+          "sourceTriangles": 200000,
+          "triangles": 187327,
+          "primitives": 1,
+          "bytes": 4958820
+        },
+        {
+          "file": "roads-13.glb",
+          "sourceTriangles": 200000,
+          "triangles": 165994,
+          "primitives": 1,
+          "bytes": 5113792
+        },
+        {
+          "file": "roads-14.glb",
+          "sourceTriangles": 200000,
+          "triangles": 185331,
+          "primitives": 1,
+          "bytes": 5319420
+        },
+        {
+          "file": "roads-15.glb",
+          "sourceTriangles": 200000,
+          "triangles": 182230,
+          "primitives": 1,
+          "bytes": 5077836
+        },
+        {
+          "file": "roads-16.glb",
+          "sourceTriangles": 200000,
+          "triangles": 183201,
+          "primitives": 1,
+          "bytes": 4873336
+        },
+        {
+          "file": "roads-17.glb",
+          "sourceTriangles": 200000,
+          "triangles": 177788,
+          "primitives": 1,
+          "bytes": 4687372
+        },
+        {
+          "file": "roads-18.glb",
+          "sourceTriangles": 200000,
+          "triangles": 185754,
+          "primitives": 1,
+          "bytes": 5015652
+        },
+        {
+          "file": "roads-19.glb",
+          "sourceTriangles": 200000,
+          "triangles": 181766,
+          "primitives": 1,
+          "bytes": 5390912
+        },
+        {
+          "file": "roads-20.glb",
+          "sourceTriangles": 200000,
+          "triangles": 171060,
+          "primitives": 1,
+          "bytes": 5269832
+        },
+        {
+          "file": "roads-21.glb",
+          "sourceTriangles": 200000,
+          "triangles": 181235,
+          "primitives": 1,
+          "bytes": 5152756
+        },
+        {
+          "file": "roads-22.glb",
+          "sourceTriangles": 200000,
+          "triangles": 188761,
+          "primitives": 1,
+          "bytes": 5246944
+        },
+        {
+          "file": "roads-23.glb",
+          "sourceTriangles": 200000,
+          "triangles": 169395,
+          "primitives": 1,
+          "bytes": 5164164
+        },
+        {
+          "file": "roads-24.glb",
+          "sourceTriangles": 200000,
+          "triangles": 186688,
+          "primitives": 1,
+          "bytes": 5400696
+        },
+        {
+          "file": "roads-25.glb",
+          "sourceTriangles": 200000,
+          "triangles": 175978,
+          "primitives": 1,
+          "bytes": 5095692
+        },
+        {
+          "file": "roads-26.glb",
+          "sourceTriangles": 200000,
+          "triangles": 180911,
+          "primitives": 1,
+          "bytes": 4590320
+        },
+        {
+          "file": "roads-27.glb",
+          "sourceTriangles": 200000,
+          "triangles": 172517,
+          "primitives": 1,
+          "bytes": 4517772
+        },
+        {
+          "file": "roads-28.glb",
+          "sourceTriangles": 245152,
+          "triangles": 226870,
+          "primitives": 2,
+          "bytes": 7185532
+        },
+        {
+          "file": "roads-29.glb",
+          "sourceTriangles": 178090,
+          "triangles": 173532,
+          "primitives": 1,
+          "bytes": 5774592
+        },
+        {
+          "file": "roads-30.glb",
+          "sourceTriangles": 200000,
+          "triangles": 150025,
+          "primitives": 1,
+          "bytes": 2325612
+        },
+        {
+          "file": "roads-31.glb",
+          "sourceTriangles": 200000,
+          "triangles": 157200,
+          "primitives": 1,
+          "bytes": 2356320
+        },
+        {
+          "file": "roads-32.glb",
+          "sourceTriangles": 200000,
+          "triangles": 162559,
+          "primitives": 1,
+          "bytes": 2583648
+        },
+        {
+          "file": "roads-33.glb",
+          "sourceTriangles": 200000,
+          "triangles": 164413,
+          "primitives": 1,
+          "bytes": 2527928
+        },
+        {
+          "file": "roads-34.glb",
+          "sourceTriangles": 177254,
+          "triangles": 128891,
+          "primitives": 1,
+          "bytes": 2140052
+        },
+        {
+          "file": "roads-35.glb",
+          "sourceTriangles": 200000,
+          "triangles": 136205,
+          "primitives": 1,
+          "bytes": 2113596
+        },
+        {
+          "file": "roads-36.glb",
+          "sourceTriangles": 200000,
+          "triangles": 146785,
+          "primitives": 1,
+          "bytes": 2221680
+        },
+        {
+          "file": "roads-37.glb",
+          "sourceTriangles": 200000,
+          "triangles": 145796,
+          "primitives": 1,
+          "bytes": 2132180
+        },
+        {
+          "file": "roads-38.glb",
+          "sourceTriangles": 199024,
+          "triangles": 140752,
+          "primitives": 1,
+          "bytes": 2169020
+        },
+        {
+          "file": "roads-39.glb",
+          "sourceTriangles": 200000,
+          "triangles": 188949,
+          "primitives": 1,
+          "bytes": 6594840
+        },
+        {
+          "file": "roads-40.glb",
+          "sourceTriangles": 200000,
+          "triangles": 188324,
+          "primitives": 1,
+          "bytes": 5928844
+        },
+        {
+          "file": "roads-41.glb",
+          "sourceTriangles": 200000,
+          "triangles": 188964,
+          "primitives": 1,
+          "bytes": 6727692
+        },
+        {
+          "file": "roads-42.glb",
+          "sourceTriangles": 200000,
+          "triangles": 187576,
+          "primitives": 1,
+          "bytes": 6380576
+        },
+        {
+          "file": "roads-43.glb",
+          "sourceTriangles": 200000,
+          "triangles": 184384,
+          "primitives": 1,
+          "bytes": 6128516
+        },
+        {
+          "file": "roads-44.glb",
+          "sourceTriangles": 200000,
+          "triangles": 190997,
+          "primitives": 1,
+          "bytes": 6198300
+        },
+        {
+          "file": "roads-45.glb",
+          "sourceTriangles": 200000,
+          "triangles": 189986,
+          "primitives": 1,
+          "bytes": 5563640
+        },
+        {
+          "file": "roads-46.glb",
+          "sourceTriangles": 200000,
+          "triangles": 187772,
+          "primitives": 1,
+          "bytes": 5997252
+        },
+        {
+          "file": "roads-47.glb",
+          "sourceTriangles": 200000,
+          "triangles": 184991,
+          "primitives": 1,
+          "bytes": 5772052
+        },
+        {
+          "file": "roads-48.glb",
+          "sourceTriangles": 200000,
+          "triangles": 191210,
+          "primitives": 1,
+          "bytes": 6790148
+        },
+        {
+          "file": "roads-49.glb",
+          "sourceTriangles": 200000,
+          "triangles": 186503,
+          "primitives": 1,
+          "bytes": 6008828
+        },
+        {
+          "file": "roads-50.glb",
+          "sourceTriangles": 196984,
+          "triangles": 182790,
+          "primitives": 1,
+          "bytes": 5153960
+        },
+        {
+          "file": "roads-51.glb",
+          "sourceTriangles": 200000,
+          "triangles": 190971,
+          "primitives": 1,
+          "bytes": 4942260
+        },
+        {
+          "file": "roads-52.glb",
+          "sourceTriangles": 223131,
+          "triangles": 188205,
+          "primitives": 2,
+          "bytes": 3489108
+        },
+        {
+          "file": "roads-53.glb",
+          "sourceTriangles": 156420,
+          "triangles": 115399,
+          "primitives": 2,
+          "bytes": 1648636
+        },
+        {
+          "file": "roads-54.glb",
+          "sourceTriangles": 200000,
+          "triangles": 139291,
+          "primitives": 1,
+          "bytes": 2078824
+        },
+        {
+          "file": "roads-55.glb",
+          "sourceTriangles": 220592,
+          "triangles": 169053,
+          "primitives": 2,
+          "bytes": 2402328
+        },
+        {
+          "file": "roads-56.glb",
+          "sourceTriangles": 182339,
+          "triangles": 159381,
+          "primitives": 3,
+          "bytes": 3674468
+        },
+        {
+          "file": "roads-57.glb",
+          "sourceTriangles": 207880,
+          "triangles": 100238,
+          "primitives": 2,
+          "bytes": 985420
+        },
+        {
+          "file": "roads-58.glb",
+          "sourceTriangles": 136044,
+          "triangles": 90619,
+          "primitives": 14,
+          "bytes": 1349840
+        }
+      ]
+    }
+  ],
+  "optimization": {
+    "ratio": 0.35,
+    "relativeError": 0.001,
+    "absoluteErrorTargetMeters": 0.1,
+    "textureMaxSize": 1024,
+    "webpQuality": 85,
+    "floatingPointPositions": true
+  },
+  "transferBytes": 449844016
+}

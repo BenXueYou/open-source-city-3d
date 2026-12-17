@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#283943" />
+    <title>杭州城市三维沙盘</title>
+    <style>
+      body { margin: 0; background: #283943; color: #eaf4f6; }
+      :where(.stage-caption) { position: absolute; left: 22px; bottom: 48px; }
+    </style>
+  </head>
+  <body>
+    <main class="city-study hz-sandbox">
+      <header class="masthead" hidden><div><p class="series">杭州城市三维沙盘</p><h1>钱江新城</h1></div></header>
+      <div class="study-layout">
+        <aside class="study-panel" aria-label="场景设置" hidden>
+          <div class="study-controls">
+            <p id="description">浏览杭州城市沙盘。</p>
+            <label class="view-label" for="view">观察机位</label><select id="view"></select>
+            <div id="hangzhou-layers">
+              <nav class="hangzhou-sandboxes" aria-label="城市场景">
+                <a href="?scene=hangzhou&amp;mode=sandbox">钱江新城 · 滨江</a>
+                <a href="?scene=hangzhou&amp;mode=sandbox&amp;district=yuhang">余杭 · 海创园</a>
+              </nav>
+              <label class="option"><input id="hz-buildings" type="checkbox" checked /> 建筑</label>
+              <label class="option"><input id="hz-roads" type="checkbox" checked /> 道路</label>
+              <label class="option"><input id="hz-water" type="checkbox" checked /> 水系</label>
+              <label>环境<select id="hz-weather"><option value="day">晴天</option><option value="sunset">傍晚</option><option value="night">夜晚</option><option value="rain">雨天</option></select></label>
+              <details><summary>卫星影像</summary><form id="hz-map-form">
+                <p>填写地标坐标以加载影像底图。</p>
+                <label>经度<input id="hz-map-lon" type="number" step="any" min="-180" max="180" required /></label>
+                <label>纬度<input id="hz-map-lat" type="number" step="any" min="-85" max="85" required /></label>
+                <label>天地图密钥（可选）<input id="hz-map-key" type="password" autocomplete="off" /></label>
+                <p>未填写密钥时使用公开影像服务。</p>
+                <button id="hz-map-locate" type="button">查询金球位置</button>
+                <button type="submit">加载底图</button><button id="hz-map-hide" type="button">关闭底图</button>
+                <output id="hz-map-status" role="status"></output>
+              </form></details>
+              <p id="hz-map-credit" hidden></p>
+              <p>拖动旋转，右键平移，滚轮缩放。</p>
+            </div>
+            <button id="retry" type="button" hidden>重新加载场景</button>
+          </div>
+        </aside>
+        <section class="study-stage" aria-label="城市三维场景">
+          <div id="viewport" role="region" tabindex="0" aria-label="城市画布"></div>
+          <div class="stage-caption"><output id="status" role="status">正在加载场景…</output><div class="stage-actions" hidden><button id="capture" type="button" disabled>保存截图</button><button id="export" type="button" disabled>下载采样数据</button></div></div>
+        </section>
+      </div>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

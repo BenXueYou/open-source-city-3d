@@ -1,93 +1,35 @@
-# open-source-city-3d
+# Hangzhou City 3D
 
+杭州城市三维沙盘示例，包含钱江新城滨江沙盘与余杭海创园沙盘。项目使用 TypeScript、Three.js、Cesium 和 Vite，演示分块模型加载、混合渲染、昼夜环境、图层控制、预设机位、车流和第一人称漫游。
 
+## 快速开始
 
-## Getting started
+需要 Node.js 20 或更高版本。先准备与项目版本匹配的资源包，并将其中的 `public/` 目录解压到项目根目录。
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
-
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
-
-## Add your files
-
-* [Create](https://docs.gitlab.com/user/project/repository/web_editor/#create-a-file) or [upload](https://docs.gitlab.com/user/project/repository/web_editor/#upload-a-file) files
-* [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
-
-```
-cd existing_repo
-git remote add origin http://192.168.1.100/basic/frontend/pro-demo/open-source-city-3d.git
-git branch -M master
-git push -uf origin master
+```bash
+pnpm install --frozen-lockfile
+pnpm check:assets
+pnpm dev
 ```
 
-## Integrate with your tools
+浏览器打开 Vite 输出的地址。生产构建使用 `pnpm build`，本地预览使用 `pnpm preview`。
 
-* [Set up project integrations](http://192.168.1.100/basic/frontend/pro-demo/open-source-city-3d/-/settings/integrations)
+## 资源
 
-## Collaborate with your team
+运行资源与源码分开发布，资源包应包含 `public/hangzhou-optimized`、`public/hangzhou-sandbox` 和 `public/water`。`pnpm check:assets` 会检查清单、首批模型、纹理和所有清单中的分块文件。
 
-* [Invite team members and collaborators](https://docs.gitlab.com/user/project/members/)
-* [Create a new merge request](https://docs.gitlab.com/user/project/merge_requests/creating_merge_requests/)
-* [Automatically close issues from merge requests](https://docs.gitlab.com/user/project/issues/managing_issues/#closing-issues-automatically)
-* [Enable merge request approvals](https://docs.gitlab.com/user/project/merge_requests/approvals/)
-* [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
+首个本地资源包名为 `hangzhou-city-3d-assets-v1.0.0.zip`，约 398 MiB（解压后约 487 MiB）。SHA-256：`b2fd411eb32ddf627ce3a29fa55504ce6fde62690c23ceb8c84a65fb1ff15b99`。解压 ZIP 中的 `public/` 目录到项目根目录。该大型文件由本地整理流程生成，未纳入 Git。
 
-## Test and Deploy
+## 目录
 
-Use the built-in continuous integration in GitLab.
+- `src/main.ts`：挂载杭州沙盘页面并绑定页面事件。
+- `src/hangzhou`：杭州沙盘模块。`components` 存放控制面板，`scene` 存放机位与漫游，`rendering` 存放渲染与环境效果，`yuhang` 存放海创园专用场景。
+- `src/hangzhou/api` 存放模型资源地址和底图适配，`data` 存放模块直接导入的模型覆盖范围和植被数据。
+- `public`：解压后的运行资源目录。
+- `tools/hangzhou`：杭州沙盘模型及数据准备工具。
 
-* [Get started with GitLab CI/CD](https://docs.gitlab.com/ci/quick_start/)
-* [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/user/application_security/sast/)
-* [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/topics/autodevops/requirements/)
-* [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/user/clusters/agent/)
-* [Set up protected environments](https://docs.gitlab.com/ci/environments/protected_environments/)
+页面支持 `?scene=hangzhou&mode=sandbox` 进入钱江新城，追加 `&district=yuhang` 进入余杭海创园。地图影像是可选的在线服务，未配置密钥时仍可使用本地场景。
 
-***
+## 许可
 
-# Editing this README
-
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
-
-## Suggestions for a good README
-
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
-
-## Name
-Choose a self-explaining name for your project.
-
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
-
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
-
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
-
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
-
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
-
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
-
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
-
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
-
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
-
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
-
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
-
-## License
-For open source projects, say how it is licensed.
-
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+源码采用 MIT License。第三方库、在线地图服务以及模型和纹理资源遵循各自的许可与使用条款，详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
