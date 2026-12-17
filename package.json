@@ -8,7 +8,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "check:assets": "node scripts/check-assets.mjs",
-    "prepare:hangzhou": "node --max-old-space-size=8192 tools/city-compare/prepare_hangzhou.mjs"
+    "prepare:hangzhou": "node --max-old-space-size=8192 tools/hangzhou/prepare_hangzhou.mjs"
   },
   "dependencies": {
     "3d-tiles-renderer": "0.4.18",

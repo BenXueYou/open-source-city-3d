@@ -1,14 +1,14 @@
 import { PerspectiveCamera, Vector3 } from 'three'
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js'
-import { createCesium, createThree, type DirectRenderer } from './renderers'
-import { createHybrid } from './hybrid'
-import { assets, optimized, optimizedUrl, type Manifest, type Layer } from './assets'
-import '../style.css'
-import type { MapPlacement } from './basemap'
-import type { Weather } from './environment'
+import { createCesium, createThree, type DirectRenderer } from './rendering/renderers'
+import { createHybrid } from './rendering/hybrid'
+import { assets, optimized, optimizedUrl, type Manifest, type Layer } from './api/assets'
+import './styles.css'
+import type { MapPlacement } from './api/basemap'
+import type { Weather } from './rendering/environment'
 import { createSandboxPanel } from './components/sandboxPanel'
-import { createSandboxWalk } from './sandboxWalk'
-import { qianjiang, yuhang, sandboxPriority, type SandboxSite, type SandboxView } from './sandboxSite'
+import { createSandboxWalk } from './scene/sandboxWalk'
+import { qianjiang, yuhang, sandboxPriority, type SandboxSite, type SandboxView } from './scene/sandboxSite'
 
 export function createHangzhou(host: HTMLElement, status: HTMLOutputElement, views: HTMLSelectElement, retry: HTMLButtonElement, getEngine: () => string, sandbox = false) {
 const query = new URLSearchParams(location.search)

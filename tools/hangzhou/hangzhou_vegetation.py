@@ -9,7 +9,7 @@ from PIL import Image, ImageDraw, ImageFilter
 import requests
 
 PUBLIC = Path('public')
-VEGETATION_DATA = Path('src/city-compare/hangzhou/data/vegetation.json')
+VEGETATION_DATA = Path('src/hangzhou/data/vegetation.json')
 WEST, NORTH, EAST, SOUTH = -17600, -18200, -12920, -13600
 STEP = 4
 SIZE = ((EAST - WEST) // STEP, (SOUTH - NORTH) // STEP)

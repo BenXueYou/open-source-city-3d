@@ -1,5 +1,5 @@
-import { createHangzhou } from './city-compare/hangzhou/main'
-import './city-compare/style.css'
+import { createHangzhou } from './hangzhou/createScene'
+import './hangzhou/styles.css'
 
 const query = new URLSearchParams(location.search)
 const yuhang = query.get('district') === 'yuhang'

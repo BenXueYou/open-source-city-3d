@@ -1,4 +1,4 @@
-"""python tools/city-compare/prepare_yuhang.py [cache-dir] (NumPy, Pillow, Shapely 2, requests)
+"""python tools/hangzhou/prepare_yuhang.py [cache-dir] (NumPy, Pillow, Shapely 2, requests)
 Geometry © OpenStreetMap contributors, ODbL 1.0. Local ground metres, south = +Z.
 """
 import io

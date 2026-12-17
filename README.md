@@ -22,10 +22,11 @@ pnpm dev
 
 ## 目录
 
-- `src/city-compare/hangzhou`：两个杭州沙盘的场景、环境、交互和控制面板。
-- `src/city-compare/hangzhou/data`：沙盘模块直接使用的模型覆盖范围和植被数据。
+- `src/main.ts`：挂载杭州沙盘页面并绑定页面事件。
+- `src/hangzhou`：杭州沙盘模块。`components` 存放控制面板，`scene` 存放机位与漫游，`rendering` 存放渲染与环境效果，`yuhang` 存放海创园专用场景。
+- `src/hangzhou/api` 存放模型资源地址和底图适配，`data` 存放模块直接导入的模型覆盖范围和植被数据。
 - `public`：解压后的运行资源目录。
-- `tools/city-compare`：杭州沙盘模型及数据准备工具。
+- `tools/hangzhou`：杭州沙盘模型及数据准备工具。
 
 页面支持 `?scene=hangzhou&mode=sandbox` 进入钱江新城，追加 `&district=yuhang` 进入余杭海创园。地图影像是可选的在线服务，未配置密钥时仍可使用本地场景。
 

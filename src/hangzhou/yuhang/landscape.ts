@@ -2,7 +2,7 @@ import {
   CanvasTexture, Color, CylinderGeometry, DoubleSide, Group, IcosahedronGeometry, InstancedMesh,
   Mesh, MeshStandardMaterial, Object3D, PlaneGeometry, SRGBColorSpace, Texture, Vector3,
 } from 'three'
-import { yuhang } from '../sandboxSite'
+import { yuhang } from '../scene/sandboxSite'
 import type { Point } from './geometry'
 
 export const promenade: Point[] = yuhang.walk.map(([x, , z]) => [x, z])

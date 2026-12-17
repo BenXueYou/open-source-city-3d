@@ -1,6 +1,6 @@
 import { Vector3, type PerspectiveCamera } from 'three'
-import type { SandboxWeather } from '../environment'
-import { yuhang, type SandboxSite, type SandboxView } from '../sandboxSite'
+import type { SandboxWeather } from '../rendering/environment'
+import { yuhang, type SandboxSite, type SandboxView } from '../scene/sandboxSite'
 import './sandboxPanel.css'
 
 export type SandboxLayer = 'buildings' | 'roads' | 'water' | 'greenery' | 'traffic' | 'landmarks'

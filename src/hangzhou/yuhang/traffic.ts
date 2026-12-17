@@ -1,5 +1,5 @@
 import { Mesh, ShaderMaterial } from 'three'
-import type { SandboxWeather } from '../environment'
+import type { SandboxWeather } from '../rendering/environment'
 import { Surfaces, type Street } from './geometry'
 import { declarations, type CityUniforms } from './materials'
 

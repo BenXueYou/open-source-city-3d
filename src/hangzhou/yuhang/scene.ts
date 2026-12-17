@@ -2,8 +2,8 @@ import {
   ACESFilmicToneMapping, Group, InstancedMesh, Material, Mesh, PCFSoftShadowMap, Points,
   MeshStandardMaterial, Scene, Texture, TextureLoader, WebGLRenderer,
 } from 'three'
-import type { SandboxWeather } from '../environment'
-import type { DirectRenderer } from '../renderers'
+import type { SandboxWeather } from '../rendering/environment'
+import type { DirectRenderer } from '../rendering/renderers'
 import { atmosphere } from './atmosphere'
 import { createFilm } from './film'
 import { Surfaces, type District, type Point } from './geometry'

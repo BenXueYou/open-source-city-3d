@@ -27,3 +27,6 @@ public/HZ_Web_Test/
 *.njsproj
 *.sln
 *.sw?
+
+# Local Vite cache
+.vite/

@@ -4,8 +4,8 @@ import { fileURLToPath } from 'node:url'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
 const required = [
-  'src/city-compare/hangzhou/data/model-coverage.json',
-  'src/city-compare/hangzhou/data/vegetation.json',
+  'src/hangzhou/data/model-coverage.json',
+  'src/hangzhou/data/vegetation.json',
   'public/hangzhou-optimized/manifest.json',
   'public/hangzhou-optimized/buildings-0.glb',
   'public/hangzhou-optimized/roads-0.glb',

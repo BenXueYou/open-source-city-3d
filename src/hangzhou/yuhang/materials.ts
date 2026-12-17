@@ -1,5 +1,5 @@
 import { Color, Matrix4, MeshStandardMaterial, Vector3, type Texture } from 'three'
-import { weatherFunctions } from '../environment'
+import { weatherFunctions } from '../rendering/environment'
 
 export function createUniforms() {
   return {

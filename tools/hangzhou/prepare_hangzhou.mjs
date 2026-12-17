@@ -13,7 +13,7 @@ const output = path.resolve('public/hangzhou-optimized')
 await mkdir(output, { recursive: true })
 await mkdir(path.join(output, 'textures'), { recursive: true })
 try {
-  const split = spawnSync('python', ['tools/city-compare/split_hangzhou.py', temporary], { stdio: 'inherit' })
+  const split = spawnSync('python', ['tools/hangzhou/split_hangzhou.py', temporary], { stdio: 'inherit' })
   if (split.status !== 0) throw new Error('Hangzhou geometry splitting failed')
   await Promise.all([MeshoptDecoder.ready, MeshoptEncoder.ready, MeshoptSimplifier.ready])
   const io = new NodeIO().registerExtensions(ALL_EXTENSIONS).registerDependencies({

@@ -2,7 +2,7 @@
 import json
 from pathlib import Path
 
-COVERAGE_OUTPUT = Path('src/city-compare/hangzhou/data/model-coverage.json')
+COVERAGE_OUTPUT = Path('src/hangzhou/data/model-coverage.json')
 
 
 def write_coverage(output):

@@ -1,5 +1,5 @@
 import { Cartesian3, Matrix4, Transforms } from 'cesium'
-import { reference, type MapPlacement } from './basemap'
+import { reference, type MapPlacement } from '../api/basemap'
 
 // 输入仍为网页局部 ENU。以金球为地理锚点，把投影米换为锚点附近地面米。
 export function globeFrame(placement: MapPlacement) {

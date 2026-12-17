@@ -2,7 +2,7 @@ import {
   HalfFloatType, LinearMipmapLinearFilter, Mesh, OrthographicCamera, PlaneGeometry,
   Matrix4, Scene, ShaderMaterial, Vector3, WebGLRenderTarget, type PerspectiveCamera, type WebGLRenderer,
 } from 'three'
-import { weatherFunctions } from '../environment'
+import { weatherFunctions } from '../rendering/environment'
 import type { CityUniforms } from './materials'
 import { createAdaptiveResolution } from './adaptiveResolution'
 
