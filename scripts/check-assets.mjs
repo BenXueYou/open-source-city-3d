@@ -1,15 +1,16 @@
 import { existsSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
+import { fileURLToPath } from 'node:url'
 
-const root = new URL('../', import.meta.url).pathname.replace(/^\//, '')
+const root = fileURLToPath(new URL('../', import.meta.url))
 const required = [
+  'src/city-compare/hangzhou/data/model-coverage.json',
+  'src/city-compare/hangzhou/data/vegetation.json',
   'public/hangzhou-optimized/manifest.json',
-  'public/hangzhou-optimized/model-coverage.json',
   'public/hangzhou-optimized/buildings-0.glb',
   'public/hangzhou-optimized/roads-0.glb',
   'public/hangzhou-sandbox/yuhang.json',
   'public/hangzhou-sandbox/yuhang-ground.webp',
-  'public/hangzhou-sandbox/vegetation.json',
   'public/hangzhou-sandbox/vegetation.webp',
   'public/water/water_normal_4096.png',
 ]

@@ -9,6 +9,7 @@ from PIL import Image, ImageDraw, ImageFilter
 import requests
 
 PUBLIC = Path('public')
+VEGETATION_DATA = Path('src/city-compare/hangzhou/data/vegetation.json')
 WEST, NORTH, EAST, SOUTH = -17600, -18200, -12920, -13600
 STEP = 4
 SIZE = ((EAST - WEST) // STEP, (SOUTH - NORTH) // STEP)
@@ -156,7 +157,7 @@ def main():
     Image.fromarray(np.uint8(np.round(texture))).save(output / 'vegetation.webp', lossless=True, method=6)
     data = {'bounds': [WEST, NORTH, EAST, SOUTH], 'plants': plants,
             'groundColor': ground.astype(int).tolist(), 'foliageColor': foliage.astype(int).tolist()}
-    (output / 'vegetation.json').write_text(json.dumps(data, separators=(',', ':')) + '\n', encoding='utf-8')
+    VEGETATION_DATA.write_text(json.dumps(data, separators=(',', ':')) + '\n', encoding='utf-8')
     print(f'{len(plants)} plant candidates; {np.mean(coverage > .5):.1%} estimated vegetation in image bounds')
 
 

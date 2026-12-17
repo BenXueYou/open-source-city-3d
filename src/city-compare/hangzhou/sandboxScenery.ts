@@ -3,7 +3,7 @@ import {
   Group, IcosahedronGeometry, InstancedMesh, Mesh, MeshStandardMaterial, Object3D, Scene,
   CanvasTexture, RepeatWrapping, Shape, ShapeGeometry, SRGBColorSpace, TextureLoader, Vector2, Vector3,
 } from 'three'
-import vegetation from '../../../public/hangzhou-sandbox/vegetation.json'
+import vegetation from './data/vegetation.json'
 import { land, trafficRoutes, waterfrontWalk } from './sandboxSite'
 import { walkGround } from './sandboxWalk'
 

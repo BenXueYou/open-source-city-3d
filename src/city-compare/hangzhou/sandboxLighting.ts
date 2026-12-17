@@ -1,5 +1,5 @@
 import type { Object3D } from 'three'
-import { updateWindowMaterials } from '../rendering/three/windowMaterials'
+import { updateWindowMaterials } from './windowMaterials'
 
 // Use a fixed grid on each facade so individual lights stay put while orbiting.
 const windows = `

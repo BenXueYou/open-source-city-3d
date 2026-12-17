@@ -23,9 +23,9 @@ pnpm dev
 ## 目录
 
 - `src/city-compare/hangzhou`：两个杭州沙盘的场景、环境、交互和控制面板。
-- `src/city-compare/rendering`：Cesium、Three.js 及混合渲染适配。
+- `src/city-compare/hangzhou/data`：沙盘模块直接使用的模型覆盖范围和植被数据。
 - `public`：解压后的运行资源目录。
-- `tools/city-compare`：模型准备和导出工具。
+- `tools/city-compare`：杭州沙盘模型及数据准备工具。
 
 页面支持 `?scene=hangzhou&mode=sandbox` 进入钱江新城，追加 `&district=yuhang` 进入余杭海创园。地图影像是可选的在线服务，未配置密钥时仍可使用本地场景。
 

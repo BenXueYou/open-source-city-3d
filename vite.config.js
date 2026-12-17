@@ -4,6 +4,7 @@ import cesium from "vite-plugin-cesium";
 // import { viteStaticCopy } from "vite-plugin-static-copy";
 
 export default defineConfig({
+  appType: "mpa",
   plugins: [cesium()],
   build: {
     rollupOptions: {
@@ -17,7 +18,7 @@ export default defineConfig({
   },
   server: {
     host: "0.0.0.0",
-    port: 3300,
+    port: 3000,
     strictPort: true,
   },
 });

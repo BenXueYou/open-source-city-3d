@@ -5,13 +5,13 @@ import mmap
 from pathlib import Path
 import sys
 import numpy as np
-from hangzhou_coverage import write_coverage
+from hangzhou_coverage import COVERAGE_OUTPUT, write_coverage
 from PIL import Image
 
 source = Path('public/HZ_Web_Test').resolve()
 output = Path(sys.argv[1])
 output.mkdir(parents=True, exist_ok=True)
-write_coverage('public/hangzhou-optimized/model-coverage.json')
+write_coverage(COVERAGE_OUTPUT)
 textures = output / 'textures'
 textures.mkdir(exist_ok=True)
 for path in source.iterdir():

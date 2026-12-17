@@ -2,6 +2,8 @@
 import json
 from pathlib import Path
 
+COVERAGE_OUTPUT = Path('src/city-compare/hangzhou/data/model-coverage.json')
+
 
 def write_coverage(output):
     source = Path('public/HZ_Web_Test/SM_Test_4Line.gltf')
@@ -22,4 +24,4 @@ def write_coverage(output):
 
 
 if __name__ == '__main__':
-    write_coverage('public/hangzhou-optimized/model-coverage.json')
+    write_coverage(COVERAGE_OUTPUT)

@@ -1,5 +1,7 @@
 import { center } from './assets'
-import coverage from '../../../public/hangzhou-optimized/model-coverage.json'
+import coverage from './data/model-coverage.json'
+
+export const imageryTemplate = 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}'
 
 export interface MapPlacement { longitude: number; latitude: number; key: string }
 export type MapTile = ReturnType<typeof tilesAt>[number]

@@ -3,14 +3,18 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f6f2e9" />
+    <meta name="theme-color" content="#283943" />
     <title>杭州城市三维沙盘</title>
+    <style>
+      body { margin: 0; background: #283943; color: #eaf4f6; }
+      :where(.stage-caption) { position: absolute; left: 22px; bottom: 48px; }
+    </style>
   </head>
   <body>
     <main class="city-study hz-sandbox">
-      <header class="masthead"><div><p class="series">杭州城市三维沙盘</p><h1>钱江新城</h1></div></header>
+      <header class="masthead" hidden><div><p class="series">杭州城市三维沙盘</p><h1>钱江新城</h1></div></header>
       <div class="study-layout">
-        <aside class="study-panel" aria-label="场景设置">
+        <aside class="study-panel" aria-label="场景设置" hidden>
           <div class="study-controls">
             <p id="description">浏览杭州城市沙盘。</p>
             <label class="view-label" for="view">观察机位</label><select id="view"></select>
@@ -41,7 +45,7 @@
         </aside>
         <section class="study-stage" aria-label="城市三维场景">
           <div id="viewport" role="region" tabindex="0" aria-label="城市画布"></div>
-          <div class="stage-caption"><output id="status" role="status">正在加载场景…</output><div class="stage-actions"><button id="capture" type="button" disabled>保存截图</button><button id="export" type="button" disabled>下载采样数据</button></div></div>
+          <div class="stage-caption"><output id="status" role="status">正在加载场景…</output><div class="stage-actions" hidden><button id="capture" type="button" disabled>保存截图</button><button id="export" type="button" disabled>下载采样数据</button></div></div>
         </section>
       </div>
     </main>

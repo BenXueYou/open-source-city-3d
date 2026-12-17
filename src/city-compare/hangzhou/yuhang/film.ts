@@ -4,7 +4,7 @@ import {
 } from 'three'
 import { weatherFunctions } from '../environment'
 import type { CityUniforms } from './materials'
-import { createAdaptiveResolution } from '../../comparison/adaptiveResolution'
+import { createAdaptiveResolution } from './adaptiveResolution'
 
 // A single HDR target supplies the full-resolution image and the wider glow samples.
 export function createFilm(renderer: WebGLRenderer, uniforms: CityUniforms) {
